@@ -1,0 +1,43 @@
+
+*{box-sizing:border-box}
+body{margin:0;background:#101512;color:#f3f1de;font:14px/1.5 system-ui;overflow:hidden}
+canvas,main,#help{position:fixed;inset:0;width:100%;height:100%}
+#hud{pointer-events:none}
+
+main{background:linear-gradient(90deg,#0b1413fa 0%,#101817ed 31%,transparent 68%),linear-gradient(transparent 62%,#091211ea);padding:5vh 5vw;overflow:auto}
+
+header,footer,nav,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.line{justify-content:space-between}
+
+small,b,button,header,footer,kbd{font:bold 12px/1.5 monospace;letter-spacing:1px;text-transform:uppercase}
+
+b,small,kbd{color:#ffb443}
+h1{font:1000 clamp(42px,6.6vw,112px)/.93 Arial;letter-spacing:-.07em;margin:6vh 0 10px}
+h2{font-size:26px;margin:6px 0}
+p{color:#c3ccc2;margin:8px 0 16px}
+
+button{color:inherit;background:#182321e6;border:1px solid #71807674;padding:10px 14px;cursor:pointer}
+button:hover,.on{border-color:#ffb443;color:#ffb443}
+button:disabled{opacity:.5;cursor:default}
+
+.go{background:#ffb443;color:#101613;font-size:15px;border:0;padding:16px 27px}
+.go:hover{background:#ffd293;color:#111}
+
+nav{margin:4vh 0 14px;gap:4px}
+article{width:min(490px,100%);background:#101b19e8;border-top:2px solid #ffb443;padding:20px;min-height:218px}
+.line{padding:5px 0;border-bottom:1px solid #ffffff18}
+.line button{padding:5px 9px}
+
+footer{padding-top:4vh}
+#help{background:#06100edd;overflow:auto;padding:6vh 10vw}
+#help article{margin:auto;width:min(680px,100%)}
+[hidden]{display:none!important}
+
+body{background:#121c19}
+header span:first-child{letter-spacing:.18em}
+button{transition:background .15s,color .15s}
+button:focus-visible{outline:2px solid #ffc679;outline-offset:3px}
+article{box-shadow:0 12px 45px #05090745;backdrop-filter:blur(8px)}
+#world{cursor:crosshair}
+@media(max-height:700px){main{padding:3vh 4vw}nav,h1{margin-top:2vh}article{padding:14px}footer{padding-top:2vh}}
+@media(max-width:740px){main{background:linear-gradient(#0b1413dc,transparent 35%,#101817)}nav{margin-top:22vh}button{padding:8px}header{gap:4px}small,header,footer{font-size:10px}}
